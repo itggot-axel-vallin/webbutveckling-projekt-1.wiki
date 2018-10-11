@@ -1,3 +1,15 @@
+### 11/10 - 2018
+
+Vad gick bra?
+Vi blev klara med startsidan, och vi har länkat till alla andra sidor som vi kommer använda oss av.
+
+Vad gick dåligt?
+Vi hann inte riktigt med det vi ville, hann inte börja på about sidan som vi egentligen ville. Vi kunde inte heller få till en slideshow på huvudsidan, vi hade också lite problem med att få in en bild i main men vi löste det.
+
+Vad ska vi göra nästa lektion?
+Vi ska börja med about sidan, sedan om vi blir klara med den börja med dom andra. Om vi blir klara med alla sidor så kan vi förfina utseendet.
+
+
 ### 04/10 - 2018
 
 Vad gick bra?
