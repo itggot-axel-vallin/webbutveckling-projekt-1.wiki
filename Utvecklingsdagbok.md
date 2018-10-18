@@ -1,4 +1,18 @@
-### 11/10 - 2018
+
+
+### 18/10 - 2018
+
+Vad gick bra?
+Vi lyckades få en viss "flyt" och hann bli mestadels klara med "main", "shop" och "about" sidorna. Vi satte bilder på shoppen och ordnade en snygg about sida.
+
+Vad gick dåligt?
+Vi blev inte helt klara (mindre justeringar) och vi hade svårt att sätta in bilderna i shoppen då storleken var felaktiga. Vi fick ordna upp filsystemet
+
+Vad ska vi göra nästa lektion?
+Få feedback från David och förhoppningsvis (kanske) göra "feed" sidan.
+
+
+## 11/10 - 2018
 
 Vad gick bra?
 Vi blev klara med startsidan, och vi har länkat till alla andra sidor som vi kommer använda oss av.
